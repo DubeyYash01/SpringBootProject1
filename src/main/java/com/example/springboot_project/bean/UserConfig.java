@@ -6,6 +6,14 @@ public class UserConfig {
 
     private String className;
 
+    public String getName() {
+        return name;
+    }
+
+    public String getClassName() {
+        return className;
+    }
+
     public void setName(String name) {
         this.name = name;
     }
